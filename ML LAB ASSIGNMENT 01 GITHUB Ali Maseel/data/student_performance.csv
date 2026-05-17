@@ -1,0 +1,301 @@
+study_hours_per_day,attendance_percentage,previous_score,sleep_hours,internet_access,parental_education,extracurricular_activities,result
+5.1,100,71,7.2,Yes,Master,Yes,Pass
+2.4,57,52,6.8,Yes,Master,Yes,Pass
+6.0,90,85,6.5,Yes,Master,No,Pass
+6.4,73,51,8.8,Yes,Bachelor,No,Pass
+0.6,77,51,5.9,No,Master,Yes,Fail
+1.9,63,72,9.4,Yes,High School,No,Pass
+4.8,73,76,6.4,Yes,High School,Yes,Pass
+3.9,96,70,5.0,Yes,High School,No,Pass
+4.5,86,32,6.8,Yes,Bachelor,Yes,Pass
+2.8,100,72,5.3,Yes,Bachelor,No,Pass
+6.3,94,43,5.7,Yes,High School,Yes,Pass
+6.1,84,66,7.2,Yes,Master,No,Pass
+4.6,100,36,7.4,No,High School,Yes,Pass
+6.8,84,70,5.9,No,High School,No,Pass
+5.4,90,47,8.0,Yes,High School,Yes,Pass
+2.8,74,39,8.2,Yes,Bachelor,No,Pass
+5.2,79,75,8.6,Yes,High School,Yes,Pass
+2.6,68,66,7.4,Yes,High School,No,Pass
+6.3,92,51,8.5,Yes,High School,No,Pass
+4.4,62,88,4.3,No,Master,No,Pass
+4.1,89,54,6.3,Yes,Other,Yes,Pass
+3.1,75,63,5.6,No,Bachelor,Yes,Pass
+6.9,94,67,6.9,Yes,Bachelor,Yes,Pass
+4.2,89,51,6.0,No,Master,Yes,Pass
+3.6,100,70,6.5,Yes,Other,No,Pass
+3.8,88,52,9.1,Yes,Bachelor,No,Pass
+5.6,56,55,6.5,Yes,Master,No,Pass
+5.2,77,87,7.2,No,Other,Yes,Pass
+5.3,62,43,6.4,Yes,Master,No,Pass
+5.4,71,19,6.8,No,Bachelor,No,Pass
+8.8,99,91,6.7,Yes,High School,No,Pass
+3.7,87,100,7.3,No,High School,Yes,Pass
+3.5,68,55,8.2,Yes,Bachelor,Yes,Pass
+2.9,64,27,8.8,Yes,Bachelor,No,Pass
+5.7,78,56,7.1,No,Bachelor,Yes,Pass
+6.8,61,57,7.5,Yes,Bachelor,Yes,Pass
+4.3,69,59,5.2,Yes,Bachelor,No,Pass
+2.8,82,42,6.6,Yes,Master,No,Pass
+2.9,94,72,7.9,Yes,High School,No,Pass
+5.8,87,71,7.8,Yes,High School,No,Pass
+6.0,46,35,7.0,Yes,Master,Yes,Pass
+5.6,82,75,7.9,Yes,Master,Yes,Pass
+3.2,79,99,7.3,No,Other,Yes,Pass
+5.0,84,65,8.3,Yes,Master,No,Pass
+4.7,100,56,7.1,Yes,Master,Yes,Pass
+4.9,49,59,6.2,Yes,High School,No,Pass
+6.2,70,73,7.1,Yes,Bachelor,Yes,Pass
+4.9,86,31,3.0,Yes,High School,No,Pass
+5.9,56,65,7.2,No,Bachelor,Yes,Pass
+4.6,99,55,3.0,No,Other,Yes,Pass
+5.1,83,95,4.5,Yes,High School,Yes,Pass
+5.8,90,59,7.3,Yes,Bachelor,Yes,Pass
+1.6,70,92,7.3,Yes,High School,No,Pass
+3.9,89,42,5.2,Yes,High School,Yes,Pass
+3.6,93,73,5.8,Yes,High School,Yes,Pass
+3.2,81,68,8.5,Yes,High School,No,Pass
+3.9,81,46,6.1,Yes,Other,No,Pass
+7.5,82,65,9.6,Yes,Bachelor,Yes,Pass
+2.8,66,84,6.7,Yes,Master,Yes,Pass
+6.4,76,56,7.2,Yes,Bachelor,Yes,Pass
+1.1,76,32,8.8,Yes,High School,No,Fail
+3.8,83,62,6.9,Yes,High School,Yes,Pass
+4.8,92,46,5.4,Yes,Master,Yes,Pass
+5.7,63,56,6.6,Yes,High School,Yes,Pass
+5.9,76,61,6.7,Yes,Other,No,Pass
+6.1,99,31,4.9,Yes,High School,Yes,Pass
+3.8,68,33,6.4,Yes,Bachelor,No,Pass
+3.6,66,71,5.7,Yes,Master,Yes,Pass
+6.2,81,53,7.9,No,High School,No,Pass
+4.1,90,16,6.7,No,High School,Yes,Fail
+1.9,78,76,6.3,Yes,Other,Yes,Pass
+2.2,97,67,6.6,Yes,High School,Yes,Pass
+2.7,90,49,7.0,Yes,Bachelor,No,Pass
+5.5,90,38,7.5,No,Bachelor,No,Pass
+4.8,86,77,5.4,Yes,High School,Yes,Pass
+5.9,100,68,5.3,No,Master,Yes,Pass
+3.6,75,100,8.1,Yes,Master,No,Pass
+4.8,50,70,6.2,Yes,High School,Yes,Pass
+5.8,100,69,4.9,Yes,Master,Yes,Pass
+3.9,72,59,7.3,Yes,High School,Yes,Pass
+5.4,80,77,7.3,Yes,High School,No,Pass
+3.2,96,73,4.7,Yes,Bachelor,No,Pass
+3.8,56,85,7.0,Yes,Other,No,Pass
+3.7,60,53,7.7,No,High School,No,Fail
+2.1,56,54,7.2,Yes,High School,Yes,Fail
+5.5,67,53,7.5,Yes,Bachelor,Yes,Pass
+3.6,84,76,4.9,Yes,Master,Yes,Pass
+4.5,85,89,7.1,No,High School,Yes,Pass
+5.5,82,54,6.3,Yes,Bachelor,Yes,Pass
+5.4,58,54,6.1,No,Master,Yes,Pass
+5.8,46,68,7.8,Yes,High School,Yes,Pass
+4.3,79,58,8.6,Yes,High School,No,Pass
+3.7,71,79,9.0,Yes,High School,Yes,Pass
+4.3,84,21,8.4,Yes,Bachelor,Yes,Pass
+1.1,88,47,6.6,Yes,Bachelor,No,Fail
+1.6,80,48,7.2,Yes,Master,No,Fail
+1.9,89,20,7.7,Yes,Bachelor,No,Fail
+2.5,81,45,6.9,No,Bachelor,No,Pass
+5.3,85,46,6.9,No,Other,No,Pass
+2.7,68,58,7.8,No,Bachelor,Yes,Pass
+3.7,75,82,6.6,Yes,Bachelor,Yes,Pass
+7.1,81,58,5.8,Yes,Other,No,Pass
+3.8,89,43,6.2,No,High School,Yes,Pass
+6.0,72,61,7.5,Yes,Master,Yes,Pass
+2.6,85,81,6.7,Yes,Master,Yes,Pass
+4.1,74,44,7.1,No,High School,Yes,Pass
+2.6,76,46,7.6,Yes,Bachelor,Yes,Pass
+3.8,90,72,6.2,Yes,High School,Yes,Pass
+6.2,50,58,7.7,No,High School,No,Pass
+1.0,60,74,7.2,Yes,Bachelor,No,Pass
+5.4,57,62,5.1,Yes,High School,Yes,Pass
+5.0,45,75,8.6,Yes,Master,No,Pass
+3.3,69,43,6.0,Yes,Other,Yes,Pass
+1.6,88,62,4.5,Yes,Master,No,Pass
+4.6,74,58,5.3,No,High School,No,Pass
+3.4,81,40,5.4,No,High School,Yes,Pass
+5.0,93,34,6.8,Yes,High School,No,Pass
+4.5,97,74,6.3,Yes,High School,No,Pass
+7.7,77,56,6.3,No,Other,No,Pass
+4.0,97,44,7.5,Yes,Bachelor,No,Pass
+2.5,79,60,7.1,Yes,High School,No,Pass
+4.9,66,82,7.1,Yes,Master,Yes,Pass
+4.9,70,21,7.2,Yes,Bachelor,No,Pass
+7.2,57,35,7.5,Yes,High School,No,Pass
+6.2,66,45,4.0,Yes,High School,No,Pass
+5.2,73,88,6.2,Yes,Bachelor,Yes,Pass
+7.4,89,67,3.9,Yes,Master,No,Pass
+2.1,100,76,6.7,Yes,High School,Yes,Pass
+3.2,59,41,6.7,Yes,Other,No,Pass
+2.6,83,42,8.1,Yes,Master,Yes,Pass
+3.7,63,70,8.2,Yes,Master,No,Pass
+1.7,85,63,7.0,Yes,High School,No,Fail
+5.8,76,72,6.0,Yes,High School,Yes,Pass
+4.1,52,59,7.3,Yes,Master,Yes,Pass
+1.6,91,67,6.0,Yes,High School,Yes,Pass
+2.5,70,65,6.7,No,Bachelor,No,Pass
+5.1,71,76,8.0,Yes,Master,No,Pass
+6.2,63,77,6.0,No,High School,Yes,Pass
+8.5,69,33,7.7,No,Master,Yes,Pass
+10.0,84,22,7.6,Yes,Other,Yes,Pass
+5.3,75,80,5.5,Yes,Master,Yes,Pass
+2.5,83,83,8.0,No,Bachelor,No,Pass
+0.2,83,44,7.6,Yes,Master,No,Fail
+5.0,96,29,6.8,Yes,Bachelor,Yes,Pass
+2.9,73,64,5.7,Yes,Master,No,Pass
+3.7,57,79,5.6,Yes,Master,Yes,Pass
+3.3,93,94,6.0,Yes,Master,No,Pass
+4.2,73,71,7.4,No,High School,Yes,Pass
+6.6,94,55,5.5,No,High School,No,Pass
+4.8,83,46,7.3,Yes,High School,No,Pass
+4.2,76,62,5.1,Yes,Bachelor,Yes,Pass
+2.4,83,57,6.4,Yes,Bachelor,No,Pass
+1.2,100,44,6.8,No,Bachelor,No,Pass
+3.5,100,99,9.9,Yes,Bachelor,Yes,Pass
+4.4,79,94,4.9,No,Master,Yes,Pass
+8.0,80,82,8.6,No,Other,No,Pass
+4.8,93,45,6.9,Yes,High School,Yes,Pass
+6.5,66,77,7.2,Yes,Master,Yes,Pass
+3.5,83,74,6.9,No,Bachelor,Yes,Pass
+2.1,78,70,7.3,Yes,Bachelor,No,Pass
+2.6,82,84,6.5,Yes,High School,Yes,Pass
+3.0,66,73,8.6,No,Master,Yes,Pass
+8.8,56,75,6.1,Yes,Other,No,Pass
+2.9,49,73,8.2,Yes,Master,Yes,Pass
+6.2,62,68,5.9,Yes,Other,No,Pass
+2.7,72,30,6.6,Yes,Other,Yes,Fail
+6.4,74,64,5.3,No,High School,No,Pass
+5.3,100,52,7.3,Yes,Bachelor,No,Pass
+4.2,93,39,8.6,Yes,Bachelor,Yes,Pass
+4.4,65,92,6.6,Yes,Other,No,Pass
+3.2,83,93,6.4,No,High School,Yes,Pass
+5.4,72,86,5.3,Yes,Bachelor,Yes,Pass
+3.6,74,67,6.4,No,Master,Yes,Pass
+2.0,81,86,4.6,Yes,High School,No,Pass
+1.9,87,62,5.5,No,Master,Yes,Pass
+4.8,73,66,7.0,No,Bachelor,Yes,Pass
+7.7,93,42,8.4,No,Other,Yes,Pass
+4.8,62,69,10.0,No,Master,Yes,Pass
+4.3,78,63,5.9,Yes,High School,Yes,Pass
+5.1,100,39,8.6,No,Master,Yes,Pass
+7.1,81,61,7.0,Yes,High School,Yes,Pass
+4.9,98,61,6.5,Yes,Bachelor,Yes,Pass
+3.7,79,94,7.3,No,Bachelor,No,Pass
+6.7,86,78,6.8,No,Master,Yes,Pass
+5.4,77,62,6.8,Yes,High School,No,Pass
+7.6,76,66,6.2,Yes,High School,Yes,Pass
+4.9,67,63,4.9,Yes,Bachelor,Yes,Pass
+2.1,84,58,4.7,Yes,Bachelor,Yes,Fail
+1.8,66,43,7.5,Yes,Bachelor,Yes,Fail
+7.8,87,59,6.3,Yes,High School,Yes,Pass
+7.9,93,49,5.9,Yes,High School,No,Pass
+4.1,83,39,6.7,Yes,Master,Yes,Pass
+3.7,74,71,7.7,Yes,High School,Yes,Pass
+7.4,84,69,6.9,Yes,Bachelor,No,Pass
+2.3,74,30,5.8,No,Other,Yes,Fail
+2.7,91,60,8.3,Yes,High School,Yes,Pass
+5.8,52,80,8.8,Yes,Master,Yes,Pass
+3.7,73,81,7.3,Yes,High School,Yes,Pass
+4.5,50,80,8.0,Yes,Master,Yes,Pass
+4.2,57,63,8.3,No,Master,No,Pass
+5.2,97,47,8.2,Yes,Master,No,Pass
+7.3,91,42,7.5,Yes,High School,Yes,Pass
+4.7,68,68,7.5,No,Bachelor,No,Pass
+5.8,57,69,7.4,No,Master,No,Pass
+0.4,36,85,5.3,Yes,High School,Yes,Pass
+4.4,70,82,7.6,Yes,High School,No,Pass
+2.8,100,60,4.9,Yes,High School,No,Pass
+2.1,84,40,5.7,Yes,Other,No,Pass
+2.7,70,56,8.4,Yes,Bachelor,No,Pass
+3.8,85,66,7.8,Yes,Bachelor,Yes,Pass
+6.3,56,58,8.6,No,Master,Yes,Pass
+1.8,74,52,6.3,Yes,Bachelor,Yes,Pass
+4.6,79,67,5.2,Yes,Bachelor,Yes,Pass
+3.5,77,53,6.4,Yes,Bachelor,Yes,Pass
+3.8,89,51,6.8,No,Bachelor,No,Fail
+6.5,83,68,6.8,Yes,High School,Yes,Pass
+5.6,87,55,8.2,No,Master,Yes,Pass
+7.2,68,66,6.2,No,Master,No,Pass
+4.2,91,67,7.2,Yes,High School,Yes,Pass
+3.1,100,41,5.4,Yes,Bachelor,Yes,Pass
+4.1,64,53,7.3,Yes,High School,No,Pass
+5.0,66,88,6.7,Yes,Other,Yes,Pass
+4.9,97,41,5.7,No,Other,Yes,Pass
+2.3,75,24,6.4,Yes,Other,Yes,Fail
+4.7,98,28,6.5,Yes,High School,No,Pass
+5.0,72,63,6.3,Yes,High School,Yes,Pass
+9.5,98,63,9.0,Yes,High School,Yes,Pass
+8.3,80,60,6.6,Yes,High School,Yes,Pass
+2.8,82,84,6.4,Yes,High School,Yes,Pass
+3.9,100,14,4.0,Yes,High School,No,Pass
+1.6,73,69,5.5,Yes,Other,Yes,Pass
+3.3,65,90,6.4,Yes,High School,No,Pass
+5.1,72,42,5.8,Yes,High School,Yes,Pass
+6.9,84,55,8.5,Yes,Master,Yes,Pass
+3.0,56,48,6.5,No,Bachelor,No,Pass
+3.2,87,46,8.4,Yes,Master,Yes,Pass
+0.2,70,56,6.8,Yes,Bachelor,Yes,Fail
+4.2,94,88,6.7,Yes,Master,No,Pass
+2.4,44,95,6.6,Yes,Bachelor,Yes,Pass
+3.4,67,56,6.7,Yes,Bachelor,Yes,Pass
+2.7,54,96,8.9,Yes,Bachelor,No,Pass
+4.3,66,63,3.7,No,Bachelor,Yes,Pass
+1.0,81,94,4.1,Yes,High School,Yes,Pass
+1.6,75,60,6.0,Yes,Bachelor,Yes,Fail
+8.8,74,64,6.7,Yes,High School,Yes,Pass
+1.9,76,69,7.6,Yes,Master,Yes,Pass
+2.3,81,100,7.3,Yes,High School,No,Pass
+8.2,64,77,6.2,Yes,High School,Yes,Pass
+10.0,88,49,8.0,Yes,High School,No,Pass
+2.2,87,79,8.0,Yes,Master,Yes,Pass
+3.8,83,55,6.9,No,High School,Yes,Pass
+5.2,86,53,8.0,Yes,Bachelor,Yes,Pass
+8.0,82,78,7.1,No,Master,No,Pass
+2.5,100,63,6.0,Yes,High School,Yes,Pass
+4.0,77,67,7.6,Yes,Master,Yes,Pass
+6.1,74,62,6.8,No,High School,No,Pass
+5.4,67,68,6.7,Yes,High School,No,Pass
+3.7,64,70,8.6,No,Bachelor,Yes,Pass
+4.2,61,27,3.5,Yes,Other,No,Fail
+1.8,66,74,4.9,Yes,High School,Yes,Pass
+4.0,77,44,5.2,No,Bachelor,Yes,Pass
+4.0,83,36,6.2,Yes,High School,Yes,Pass
+5.0,79,61,6.4,Yes,Bachelor,Yes,Pass
+3.4,67,64,4.7,Yes,Bachelor,Yes,Pass
+5.4,91,50,5.4,Yes,Bachelor,No,Pass
+6.5,88,77,5.6,No,Bachelor,Yes,Pass
+4.8,76,38,9.9,Yes,High School,No,Pass
+5.2,69,55,9.0,Yes,Bachelor,No,Pass
+4.6,86,51,6.2,No,Bachelor,No,Pass
+4.5,81,61,6.2,Yes,Bachelor,No,Pass
+3.1,58,67,5.2,Yes,High School,No,Pass
+5.1,77,44,4.2,Yes,Bachelor,No,Pass
+4.3,82,75,6.5,Yes,Bachelor,Yes,Pass
+8.7,65,63,5.4,Yes,High School,Yes,Pass
+7.6,81,28,6.6,Yes,High School,Yes,Pass
+5.3,58,27,4.6,Yes,Bachelor,Yes,Pass
+3.0,97,62,5.7,Yes,Master,Yes,Pass
+2.3,95,58,6.9,Yes,High School,No,Pass
+6.9,74,60,7.2,No,Master,Yes,Pass
+5.0,83,61,7.2,Yes,Bachelor,No,Pass
+5.5,44,66,5.0,Yes,Master,Yes,Pass
+1.0,62,79,7.8,No,Bachelor,Yes,Pass
+6.4,74,42,5.7,Yes,Bachelor,Yes,Pass
+5.4,63,41,7.5,Yes,Bachelor,Yes,Pass
+2.3,88,42,6.7,Yes,Other,Yes,Pass
+3.6,100,67,4.9,Yes,Bachelor,Yes,Pass
+5.0,62,84,6.3,No,Bachelor,Yes,Pass
+4.6,66,54,7.2,Yes,Bachelor,Yes,Pass
+3.9,81,17,7.5,Yes,Master,Yes,Pass
+4.3,100,31,6.5,Yes,High School,Yes,Pass
+4.0,61,47,8.7,Yes,Bachelor,Yes,Pass
+4.8,81,52,8.0,Yes,Bachelor,Yes,Pass
+7.4,100,55,6.4,Yes,Other,Yes,Pass
+0.0,55,63,7.7,Yes,Bachelor,Yes,Pass
+4.0,60,56,9.2,Yes,Bachelor,Yes,Pass
+4.9,72,81,9.2,Yes,Other,No,Pass
+5.1,71,50,5.1,Yes,Bachelor,No,Pass
+3.8,89,46,5.5,Yes,High School,No,Pass
+1.0,81,71,8.6,Yes,High School,Yes,Fail
+5.2,53,34,5.3,Yes,High School,Yes,Pass
